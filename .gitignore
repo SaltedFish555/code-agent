@@ -1,0 +1,44 @@
+# Gradle & Kotlin
+.gradle/
+.kotlin/
+/build/
+/app/build/
+**/build/
+local.properties
+*.hprof
+*.log
+
+# Android Studio / IntelliJ / macOS
+*.iml
+/.idea/
+.DS_Store
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Build artifacts & signing keys
+*.apk
+*.ap_
+*.aab
+*.dex
+*.keystore
+*.jks
+*.p12
+*.p8
+*.pem
+*.key
+keystore.properties
+google-services.json
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Script temporary directories
+scripts/.tmp/
+scripts/.tmp-termux/
+
+# Local agent/IDE scratch configs
+.codeagent/
+.claude/
